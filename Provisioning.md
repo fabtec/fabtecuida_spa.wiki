@@ -1,3 +1,5 @@
+Setup one instance for serving SPA static files using a node.js server inside dokku-docker container with heroku-like deployment interaction.
+
 ### Procedure
 
 1) Create instance in cloud provider.
